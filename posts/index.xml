@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on lab</title>
+    <link>https://asmyliuvgtu.github.io/posts/</link>
+    <description>Recent content in Posts on lab</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://asmyliuvgtu.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>postas</title>
+      <link>https://asmyliuvgtu.github.io/posts/postas/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://asmyliuvgtu.github.io/posts/postas/</guid>
+      <description>&lt;h1 id=&#34;postas&#34;&gt;postas&lt;/h1&gt;
+&lt;p&gt;kazkoks tekstas &lt;code&gt;kodas&lt;/code&gt; tekstas. tekstas tekstas tekstas tekstas tekstas tekstas tekstas tekstas tekstas tekstas
+myliuvgtu123&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>postas2</title>
+      <link>https://asmyliuvgtu.github.io/posts/postas2/</link>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://asmyliuvgtu.github.io/posts/postas2/</guid>
+      <description>&lt;h1 id=&#34;pavadinimas&#34;&gt;pavadinimas&lt;/h1&gt;
+&lt;p&gt;tekstas&lt;/p&gt;
+&lt;h2 id=&#34;nuotrauka&#34;&gt;nuotrauka&lt;/h2&gt;
+&lt;p&gt;&lt;img alt=&#34;nuotrauka&#34; loading=&#34;lazy&#34; src=&#34;https://asmyliuvgtu.github.io/images/image1.png&#34;&gt;&lt;/p&gt;
+&lt;h2 id=&#34;kodas&#34;&gt;kodas&lt;/h2&gt;
+&lt;p&gt;kazkokia informacija&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-csharp&#34; data-lang=&#34;csharp&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#66d9ef&#34;&gt;private&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;static&lt;/span&gt; &lt;span style=&#34;color:#66d9ef&#34;&gt;void&lt;/span&gt; Method(&lt;span style=&#34;color:#66d9ef&#34;&gt;int&lt;/span&gt; arg)
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;{
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;	_kazkas = &lt;span style=&#34;color:#ae81ff&#34;&gt;15&lt;/span&gt; + arg;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;}
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;kita informacija&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
